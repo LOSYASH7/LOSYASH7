@@ -27,4 +27,4 @@ Pick a set right inside Telegram, see the price with delivery, and place an orde
 
 ### 📫 Contact
 
-[Telegram: @username] · [LinkedIn] · [email]
+[Telegram: @tolin4ike] ·  [asanzharovskij@bk.ru]
