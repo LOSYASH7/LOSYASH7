@@ -14,16 +14,16 @@ Pick a set right inside Telegram, see the price with delivery, and place an orde
 
 **Frontend:** TypeScript, JavaScript, React, Vite, HTML/CSS
 **Backend & data:** Python, Flask, FastAPI, SQL, web scraping
-**ML in the browser:** TensorFlow.js
+**ML in the browser:** TensorFlow.js, MediaPipe
 **Tools:** Docker, Git, Figma, Electron
 
 ### 📂 Projects
 
-| Project | What it is |
-|---|---|
-| [VISIO](https://github.com/LOSYASH7/visio_models) | Object detection in the browser with TensorFlow.js: dashboard, webcam mode, EN/RU |
-| [vacancy-parser](https://github.com/LOSYASH7/vacancy-parser) | Job vacancy scraper with a web UI and analytics, Python + Flask + Docker |
-| [My-App-Web](https://github.com/LOSYASH7/My-App-Web) | React + TypeScript web app |
+| Project | What it is | Demo |
+|---|---|---|
+| [VISIO](https://github.com/LOSYASH7/visio_models) | Object detection in the browser with TensorFlow.js: dashboard, webcam mode, EN/RU | [▶ Live](https://visio-demo.netlify.app) |
+| [My-App-Web](https://github.com/LOSYASH7/My-App-Web) | Pose game: match on-screen poses with your webcam, MediaPipe + React | [▶ Live](https://my-appweb.netlify.app) |
+| [vacancy-parser](https://github.com/LOSYASH7/vacancy-parser) | Job vacancy scraper with a web UI and analytics, Python + Flask + Docker | — |
 
 ### 📫 Contact
 
