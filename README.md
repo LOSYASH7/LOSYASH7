@@ -1,16 +1,32 @@
-## Hi there 👋
+<!-- Черновик README для репозитория LOSYASH7/LOSYASH7. Всё в [квадратных скобках] нужно заменить или удалить. -->
 
-<!--
-**LOSYASH7/LOSYASH7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anatoly 👋
 
-Here are some ideas to get you started:
+[Product-minded developer] based in the Netherlands 🇳🇱. I build small, friendly web apps and Telegram Mini Apps, from the first mockup to a working product.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧸 Now building: mimi box
+
+**mimi box** is a Telegram Mini App for ordering LEGO sets from Europe.
+Pick a set right inside Telegram, see the price with delivery, and place an order in a few taps.
+
+- 📱 Telegram Mini App, [React + TypeScript + Vite]
+- 🎨 Design mockups: [link to Figma]
+- 🔗 Repo: [github.com/LOSYASH7/mimi-box]
+
+### 🛠 What I work with
+
+**Frontend:** TypeScript, JavaScript, React, Vite, HTML/CSS
+**Backend & data:** Python, Flask, SQL, web scraping
+**Tools:** Docker, Git, Figma
+
+### 📂 Projects
+
+| Project | What it is |
+|---|---|
+| [mimi box](https://github.com/LOSYASH7/mimi-box) | Telegram Mini App for ordering LEGO from Europe |
+| [My-App-Web](https://github.com/LOSYASH7/My-App-Web) | [One line: what the app does] |
+| [vacancy-parser](https://github.com/LOSYASH7/project-MTUCI-parsing-) | Job vacancy scraper with a web UI, Python + Docker |
+
+### 📫 Contact
+
+[Telegram: @username] · [LinkedIn] · [email]
